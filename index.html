@@ -2,37 +2,38 @@
 <html lang="nl">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta content="width=device-width, initial-scale=1" name="viewport">
     <title>Eenheden123D</title>
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
-          integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
-    <link rel="stylesheet" href="style.css">
+    <link crossorigin="anonymous" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+          integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" rel="stylesheet">
+    <link href="style.css" rel="stylesheet">
+    <script src="consteenheden.js" defer></script>
 </head>
 <body>
     <main class="container py-5">
         <div class="card mx-auto">
             <header class="card-header bg-white text-center">
-                <h1 class="fs-6 fw-normal mb-0">Eenheden123D</h1>
+                <h1 class="fs-6 fw-normal mb-0">Eenheden123 App</h1>
             </header>
 
             <div class="card-body">
-                <select class="form-select mb-3" aria-label="Soort eenheid">
+                <select aria-label="Soort eenheid" class="form-select mb-3">
                     <option value="1D">1D (lengte)</option>
-                    <option value="2D">2D (oppervlakte)</option>
-                    <option value="3D">3D (inhoud)</option>
+                    <option value="2D">2D (kweenie)</option>
+                    <option value="3D">3D (kweenie)</option>
                 </select>
 
                 <div class="row align-items-center mb-3">
                     <div class="col-4">
                         <div class="input-group">
-                            <input class="form-control" type="text" aria-label="Gegeven waarde" disabled>
+                            <input aria-label="Gegeven waarde" class="form-control" disabled type="text">
                             <span class="input-group-text"></span>
                         </div>
                     </div>
                     <div class="col-auto text-center">=</div>
                     <div class="col">
                         <div class="input-group">
-                            <input class="form-control" type="text" inputmode="decimal" aria-label="Jouw antwoord">
+                            <input aria-label="Jouw antwoord" class="form-control" inputmode="decimal" type="text">
                             <span class="input-group-text"></span>
                         </div>
                     </div>
@@ -40,15 +41,15 @@
 
                 <div class="row">
                     <div class="col">
-                        <button class="btn btn-primary w-100" type="button">NIEUW</button>
+                        <button id="nieuw-knop" class="btn btn-primary w-100" type="button">NIEUW</button>
                     </div>
                     <div class="col">
-                        <button class="btn btn-success w-100" type="button">CHECK</button>
+                        <button id="check-knop" class="btn btn-success w-100" type="button">CHECK</button>
                     </div>
                 </div>
             </div>
 
-            <footer class="card-footer bg-white text-center text-body-secondary">2026 Gemaakt Door Thijn</footer>
+            <footer class="card-footer bg-white text-center text-body-secondary">gemaakt Door Thijn</footer>
         </div>
     </main>
 </body>
